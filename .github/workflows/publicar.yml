@@ -1,0 +1,68 @@
+name: "Publicar Expediente México v1.6"
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Preparar sitio y restaurar fotos/iconos/APK firmados
+        run: |
+          mkdir -p _site
+          for item in index.html hv-intro.js app descarga.html privacidad.html \
+                      terminos.html eliminacion-datos.html manifest.webmanifest \
+                      sw.js version.json LICENSE AUTORIA.md README.md \
+                      CREDITOS-FOTOS.md; do
+            cp -r "$item" _site/
+          done
+          python3 scripts/decode-assets.py _site
+          sha256sum expediente-mexico.apk | tee apk-sha256.txt
+          ls -lh expediente-mexico.apk
+          ls _site/img | wc -l
+
+      - name: Activar GitHub Pages
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
+
+      - name: Subir sitio
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Desplegar sitio
+        id: deployment
+        uses: actions/deploy-pages@v4
+
+      - name: Publicar APK Android v1.6
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v1.6
+          name: "Expediente México v1.6"
+          body: |
+            Descarga para Android de Expediente México v1.6.
+            Toda la historia de México con fuentes: pueblos originarios, presidentes uno por uno, guerras de los dos lados, corrupción documentada separando sentencia de acusación, lo que se vendió, la deuda, el petróleo, estado por estado y lo bueno también. 40 fotos reales con crédito.
+            Incluye buscador con voz, asistente local, quiz, juego «Adivina el presidente», modo abuelos, modo escuela, cuentas de usuario (invitado y PIN local funcionan; Google/Facebook en preparación; compartir por WhatsApp), panel privado del dueño con estadísticas reales y QR para compartir. Intro oficial Héctor Valencia v22.4 al abrir.
+            El APK trae la app completa adentro y funciona sin internet; los enlaces a fuentes oficiales necesitan conexión. Gratis en prueba.
+            App original © 2026 Héctor Valencia. Todos los derechos reservados. Los datos históricos pertenecen a sus fuentes públicas y se citan con crédito.
+            SHA-256 del APK: ver archivo apk-sha256.txt adjunto.
+          files: |
+            expediente-mexico.apk
+            apk-sha256.txt
