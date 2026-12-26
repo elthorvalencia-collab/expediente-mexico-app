@@ -233,7 +233,7 @@ details.carta summary .mas{transition:transform .25s ease;box-shadow:0 6px 14px 
 <body>
 <header class="top">
   <div class="bandera" aria-hidden="true"><i class="v"></i><i class="b">🦅</i><i class="r"></i></div>
-  <h1>Expediente México<small>Historia completa, con fuentes · v1.6</small></h1>
+  <h1>Expediente México<small>Historia completa, con fuentes · v1.7</small></h1>
   <div class="sp"></div>
   <button class="btn chico" id="btnDuenoTop" onclick="ir('dueno')">👑 Dueño</button>
 </header>
@@ -566,7 +566,7 @@ details.carta summary .mas{transition:transform .25s ease;box-shadow:0 6px 14px 
 </main>
 
 <footer>
-  <p><b>Expediente México v1.6</b> · © 2026 Héctor Valencia<br>
+  <p><b>Expediente México v1.7</b> · © 2026 Héctor Valencia<br>
   Historia con fuentes públicas y legales. Hecho probado ≠ acusación ≠ versión oficial ≠ debate.<br>
   Intro oficial Héctor Valencia v22.4.</p>
 </footer>
@@ -588,7 +588,7 @@ const IMG_CREDITOS={"angel": {"titulo": "Ángel de la Independencia al atardecer
 <script>
 "use strict";
 const $=s=>document.querySelector(s);
-/* v1.6 publicación: enlace oficial de descarga (QR y compartir apuntan aquí) */
+/* v1.7 publicación: enlace oficial de descarga (QR y compartir apuntan aquí) */
 const ENLACE_DESCARGA="https://elthorvalencia-collab.github.io/expediente-mexico-app/descarga.html";
 const ENLACE_APP="https://elthorvalencia-collab.github.io/expediente-mexico-app/";
 const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -965,7 +965,7 @@ function pintarPanelDueno(){
   '<div class="carta"><h3>👑 Bienvenido, Héctor Valencia</h3>'+
   '<p><span class="etq probado">✔ Pase libre de dueño activo</span></p>'+
   '<p>Tienes acceso gratis a <b>todos</b> los planes, extras y beneficios de Expediente México. Sin cargos ocultos y sin ningún cobro sin tu aprobación. Si algún día algo cuesta (servidor, tienda, etc.), se te avisa antes con el precio para que tú decidas.</p>'+
-  '<h4>📊 Tu app hoy</h4><p>🎩 '+DATA.presidentes.length+' gobernantes · 🕰 '+DATA.epocas.length+' épocas · ⚔ '+DATA.guerras.length+' guerras · 💸 '+DATA.casos.length+' casos · 🏛️ '+((DATA.gobernadores||[]).length)+' gobernadores/alcaldes · 💰 '+((DATA.dinero||[]).length)+' rastros del dinero · 📰 '+((DATA.viral||[]).length)+' viral vs documento · 🏅 '+((DATA.quiz||[]).length)+' preguntas de quiz · 🗺️ '+((DATA.estados||[]).length)+' estados · 👥 '+((DATA.detras||[]).length)+' detrás del poder · 📜 '+((DATA.documentos||[]).length)+' documentos · 🏆 '+((DATA.bueno||[]).length)+' orgullos · ❓ '+((DATA.mitos||[]).length)+' mitos · 📖 '+((DATA.glosario||[]).length)+' palabras del glosario · 📚 '+DATA.fuentes.length+' fuentes · v1.6</p>'+
+  '<h4>📊 Tu app hoy</h4><p>🎩 '+DATA.presidentes.length+' gobernantes · 🕰 '+DATA.epocas.length+' épocas · ⚔ '+DATA.guerras.length+' guerras · 💸 '+DATA.casos.length+' casos · 🏛️ '+((DATA.gobernadores||[]).length)+' gobernadores/alcaldes · 💰 '+((DATA.dinero||[]).length)+' rastros del dinero · 📰 '+((DATA.viral||[]).length)+' viral vs documento · 🏅 '+((DATA.quiz||[]).length)+' preguntas de quiz · 🗺️ '+((DATA.estados||[]).length)+' estados · 👥 '+((DATA.detras||[]).length)+' detrás del poder · 📜 '+((DATA.documentos||[]).length)+' documentos · 🏆 '+((DATA.bueno||[]).length)+' orgullos · ❓ '+((DATA.mitos||[]).length)+' mitos · 📖 '+((DATA.glosario||[]).length)+' palabras del glosario · 📚 '+DATA.fuentes.length+' fuentes · v1.7</p>'+
   '<h4>⚖ Mis derechos de dueño</h4><p>© 2026 Héctor Valencia. La app, su nombre, diseño y textos originales son tuyos. Los datos históricos son de sus fuentes públicas, con crédito. Registro de administrador: <b>cerrado</b> (solo tu PIN). Nadie publica ni cobra nada sin tu aprobación concreta.</p></div>'+
   '<div class="carta"><h3>💚 Precios de los planes (solo tú los cambias)</h3>'+
   DATA.planes.map((p,i)=>'<p><b>'+esc(p.t)+'</b><br><input type="text" id="precio'+i+'" value="'+esc(precios[i]||p.precio)+'"></p>').join("")+
@@ -1781,7 +1781,7 @@ function descargarCartel(){
 }
 
 
-/* ---------- SERVIDOR COMPARTIDO v1.6 (panel privado del dueño) ---------- */
+/* ---------- SERVIDOR COMPARTIDO v1.7 (panel privado del dueño) ---------- */
 /* Mismo servidor Supabase ya existente de Héctor (consentidogs), tablas
    expediente_* propias: no se mezcla con ninguna otra app. La clave de
    abajo es la clave PUBLICABLE (va en la app, no es secreta): el servidor

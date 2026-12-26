@@ -3,7 +3,7 @@
 © 2026 Héctor Valencia. Todos los derechos reservados sobre la aplicación
 «Expediente México»: su nombre, diseño, textos originales, estructura,
 asistente local, quiz, ruta guiada, comparador, verificador y código
-(v1.6, 2026-12-26).
+(v1.7, 2026-12-26).
 
 - Intro oficial Héctor Valencia v22.4, obra de Héctor Valencia, integrado
   en la aplicación.

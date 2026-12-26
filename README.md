@@ -1,4 +1,4 @@
-# Expediente México v1.6
+# Expediente México v1.7
 
 © 2026 Héctor Valencia. Proyecto independiente, sin mezclar con ningún otro.
 
@@ -16,7 +16,7 @@ y modo escuela. 40 fotos reales con licencia y crédito
 - App: https://elthorvalencia-collab.github.io/expediente-mexico-app/
 - Descarga (Android / iPhone / QR / cartel): https://elthorvalencia-collab.github.io/expediente-mexico-app/descarga.html
 - iPhone: https://elthorvalencia-collab.github.io/expediente-mexico-app/app/
-- APK Android v1.6: https://github.com/elthorvalencia-collab/expediente-mexico-app/releases/download/v1.6/expediente-mexico.apk
+- APK Android v1.7: https://github.com/elthorvalencia-collab/expediente-mexico-app/releases/download/v1.7/expediente-mexico.apk
 
 ## Cuentas y dueño
 - Invitado y cuenta local nombre+PIN funcionan (guardada solo en el

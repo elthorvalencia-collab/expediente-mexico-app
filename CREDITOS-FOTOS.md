@@ -1,9 +1,11 @@
-# Créditos de fotos — Expediente México v1.6
+# Créditos de fotos — Expediente México v1.7
 
 Todas las fotos son reales, de dominio público o licencia libre verificada, con crédito visible en la app. Nada de fotos con derechos sin permiso ni caras inventadas de personas reales. © 2026 Héctor Valencia (app); cada foto conserva la licencia de su autor.
 
 v1.4: 40 fotos en alta resolución (24 Pexels anteriores redescargadas a 1600px, Ángel a 1920px; 14 nuevas Pexels; 2 dominio público Library of Congress). Pensado para celulares más nuevos tipo Samsung Galaxy A25.
 
+
+> v1.7: la foto del Ángel de la Independencia (angel.jpg) se retocó para quitar letreros comerciales visibles en los edificios del fondo. Se mantiene el crédito de su autor y su licencia.
 | Archivo | Foto | Autor | Licencia | Fuente |
 |---|---|---|---|---|
 | agave.jpg | Campo de agave bajo el sol en México (foto ilustrativa del agave para tequila/mezcal) | Jose de los Santos Calderón | Licencia Pexels (uso libre) | https://www.pexels.com/photo/green-plants-on-the-field-12577014/ |

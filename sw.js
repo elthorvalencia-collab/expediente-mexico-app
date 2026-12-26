@@ -1,5 +1,5 @@
-/* Expediente México · service worker v1.6 · © 2026 Héctor Valencia */
-const CACHE = "expediente-mexico-v1.6";
+/* Expediente México · service worker v1.7 · © 2026 Héctor Valencia */
+const CACHE = "expediente-mexico-v1.7";
 const ASSETS = ["./", "index.html", "hv-intro.js", "app/", "app/index.html",
   "descarga.html", "privacidad.html", "terminos.html", "eliminacion-datos.html",
   "manifest.webmanifest", "icon-192.png", "icon-512.png", "version.json",

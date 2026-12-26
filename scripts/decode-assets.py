@@ -10,10 +10,10 @@ root = pathlib.Path(__file__).resolve().parent.parent
 site = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else root / "_site"
 site.mkdir(parents=True, exist_ok=True)
 
-APK_SHA256 = "65d5afdbdba65e8c6484f63e11c8e48173d1cceef03cdae232ea34f126aa4aba"
+APK_SHA256 = "68748645b75ad1c3989aad2c0c481f42764e2c81ac45b1d68c073f118c33e205"
 IMG_SHA256 = {
  "img/agave.jpg": "8cb23a6ea1e792ec3b155b3580c72fdfc244f0d11f7a4493ee72b84eefb5e8ae",
- "img/angel.jpg": "ef8342e14a9f43e2f2217a2fce0dbcd85b410b4f877213682848de460ad3ad76",
+ "img/angel.jpg": "8bc1b6c32824c6ff0943044533b8f300a3bd29942669f0930c3f631bfe1f8212",
  "img/bandera.jpg": "b254fc202e79b7bdfceda600815204b32425b1f398ca7f856b2d1ad31aae3c02",
  "img/cenote.jpg": "21d3dc11a138001aa064273c15a8b74e90b1381a18cc0d1f00c0522e06944021",
  "img/chapultepec.jpg": "5a2a3741748e8d54efcf9b6139bc0e0208ef28c77b4d03aef8ff709459b2fa41",
