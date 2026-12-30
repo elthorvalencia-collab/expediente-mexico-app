@@ -3,7 +3,7 @@
  "short_name": "Expediente México",
  "description": "Toda la historia de México con fuentes: presidentes uno por uno, corrupción documentada, guerras, estado por estado y lo bueno también. Cuentas de usuario y panel privado del dueño. © 2026 Héctor Valencia",
  "lang": "es-MX",
- "version": "1.7",
+ "version": "2.0",
  "start_url": ".",
  "scope": ".",
  "display": "standalone",

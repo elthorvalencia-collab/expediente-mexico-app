@@ -1,4 +1,4 @@
-# Créditos de fotos — Expediente México v1.7
+# Créditos de fotos — Expediente México v2.0 PRO
 
 Todas las fotos son reales, de dominio público o licencia libre verificada, con crédito visible en la app. Nada de fotos con derechos sin permiso ni caras inventadas de personas reales. © 2026 Héctor Valencia (app); cada foto conserva la licencia de su autor.
 
@@ -48,3 +48,23 @@ v1.4: 40 fotos en alta resolución (24 Pexels anteriores redescargadas a 1600px,
 | xochimilco.jpg | Trajineras de colores en los canales de Xochimilco, Ciudad de México | Mauricio Borja | Licencia Pexels (uso libre) | https://www.pexels.com/photo/people-in-gondolas-in-xochimilco-mexico-12320270/ |
 | zacatecas.jpg | Catedral y ciudad de Zacatecas | Photography Gu | Licencia Pexels (uso libre) | https://www.pexels.com/photo/31752314/ |
 | zocalo.jpg | Zócalo y Catedral Metropolitana, Ciudad de México | Jimmy Elizarraras | Licencia Pexels (uso libre) | https://www.pexels.com/photo/20848563/ |
+
+v2.0 PRO: 17 fotos reales nuevas con licencia Pexels verificada (57 en total). Sin letreros comerciales visibles ni caras inventadas.
+
+| uxmal.jpg | Pirámide del Adivino de Uxmal, Yucatán, entre la selva | Camila Vazquez | Licencia Pexels (uso libre) | https://www.pexels.com/photo/magnificent-view-of-uxmal-pyramid-in-mexico-32877044/ |
+| montealban.jpg | Ruinas de Monte Albán, Oaxaca | Mauricio Borja | Licencia Pexels (uso libre) | https://www.pexels.com/photo/man-standing-near-green-tree-under-blue-sky-11695229/ |
+| taxco.jpg | Techos rojos y calles de Taxco, Guerrero, vista aérea | Heber Vazquez | Licencia Pexels (uso libre) | https://www.pexels.com/photo/scenic-aerial-view-of-taxco-guerrero-mexico-29726443/ |
+| patzcuaro.jpg | Isla de Janitzio en el lago de Pátzcuaro, Michoacán, vista aérea | David Gracia | Licencia Pexels (uso libre) | https://www.pexels.com/photo/city-on-island-on-muddy-lake-12332255/ |
+| piedrasol.jpg | Piedra del Sol mexica en primer plano, Museo Nacional de Antropología | Enzo Renz | Licencia Pexels (uso libre) | https://www.pexels.com/photo/an-ancient-stone-carving-with-a-large-sun-28220120/ |
+| sumidero.jpg | Paredes del Cañón del Sumidero, Chiapas, desde el río | Yohantha Gunawarna | Licencia Pexels (uso libre) | https://www.pexels.com/photo/river-in-a-tall-canyon-24596664/ |
+| cabos.jpg | El Arco y Land's End de Cabo San Lucas, Baja California Sur, al atardecer | Vladimir Miranda | Licencia Pexels (uso libre) | https://www.pexels.com/photo/aerial-view-of-rock-formations-in-los-cabos-mexico-19226163/ |
+| bacalar.jpg | Muelle con palapa en la laguna de Bacalar, Quintana Roo, al amanecer | Walter Alejandro | Licencia Pexels (uso libre) | https://www.pexels.com/photo/wooden-gazebo-at-the-end-of-the-pier-at-dawn-16653838/ |
+| campeche.jpg | Esquina colonial de colores en San Francisco de Campeche | Edgar Mosqueda Camacho | Licencia Pexels (uso libre) | https://www.pexels.com/photo/vibrant-colonial-architecture-in-campeche-mexico-32204765/ |
+| acapulco.jpg | Bahía y edificios de Acapulco, Guerrero | Luis Merlos Vega | Licencia Pexels (uso libre) | https://www.pexels.com/photo/city-on-sea-coast-17231850/ |
+| mazatlan.jpg | Isla Venados vista desde la playa de Mazatlán, Sinaloa | Mafer Castañeda | Licencia Pexels (uso libre) | https://www.pexels.com/photo/peaceful-beach-view-of-isla-venados-mazatlan-33356121/ |
+| calakmul.jpg | Estructura 1 de Calakmul, Campeche, rodeada de selva, vista aérea | Mikhail Nilov | Licencia Pexels (uso libre) | https://www.pexels.com/photo/birds-eye-view-of-estructura-1-calakmul-6943660/ |
+| cholula.jpg | Gran Pirámide de Cholula con su iglesia y la ciudad, Puebla, vista aérea | Mikhail Nilov | Licencia Pexels (uso libre) | https://www.pexels.com/photo/city-road-landscape-nature-6942965/ |
+| sancristobal.jpg | San Cristóbal de las Casas, Chiapas, vista aérea con cielo de tormenta | Mikhail Nilov | Licencia Pexels (uso libre) | https://www.pexels.com/photo/aerial-view-of-city-under-cloudy-sky-6943273/ |
+| pachuca.jpg | Reloj Monumental de Pachuca, Hidalgo, en blanco y negro | Emmanuel Hernández | Licencia Pexels (uso libre) | https://www.pexels.com/photo/monochrome-photo-of-an-old-tower-10991757/ |
+| lapaz.jpg | Playa de La Paz, Baja California Sur, al atardecer | Andrea Hinojosa | Licencia Pexels (uso libre) | https://www.pexels.com/photo/view-of-a-sea-16358498/ |
+| islamujeres.jpg | Muelle sobre el mar turquesa de Isla Mujeres, Quintana Roo, vista aérea | omar perez | Licencia Pexels (uso libre) | https://www.pexels.com/photo/tourists-on-pier-with-thatched-sunshades-15875443/ |

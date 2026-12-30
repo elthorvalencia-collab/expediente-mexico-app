@@ -1,4 +1,4 @@
-# Expediente México v1.7
+# Expediente México v2.0 PRO
 
 © 2026 Héctor Valencia. Proyecto independiente, sin mezclar con ningún otro.
 
@@ -9,14 +9,14 @@ versión oficial / debate, violencia con datos oficiales, ventas y
 privatizaciones, deuda, petróleo, estado por estado (32 estados),
 documentos clave, mitos con veredicto, lo bueno también, buscador con
 voz, asistente local, quiz, juego «Adivina el presidente», modo abuelos
-y modo escuela. 40 fotos reales con licencia y crédito
+y modo escuela. 57 fotos reales con licencia y crédito
 (`CREDITOS-FOTOS.md`). Intro oficial Héctor Valencia v22.4.
 
 ## Enlaces
 - App: https://elthorvalencia-collab.github.io/expediente-mexico-app/
 - Descarga (Android / iPhone / QR / cartel): https://elthorvalencia-collab.github.io/expediente-mexico-app/descarga.html
 - iPhone: https://elthorvalencia-collab.github.io/expediente-mexico-app/app/
-- APK Android v1.7: https://github.com/elthorvalencia-collab/expediente-mexico-app/releases/download/v1.7/expediente-mexico.apk
+- APK Android v2.0 PRO: https://github.com/elthorvalencia-collab/expediente-mexico-app/releases/download/v2.0/expediente-mexico.apk
 
 ## Cuentas y dueño
 - Invitado y cuenta local nombre+PIN funcionan (guardada solo en el
@@ -49,3 +49,6 @@ base64 (`assets.b64.json`, `img-*.b64`) y el APK firmado en
 GitHub Actions verificando SHA-256 antes de publicar Pages y el
 release. La versión web es ligera: `index.html` + `img/` + intro
 externo `hv-intro.js`; `app/` es la copia para iPhone.
+
+## v2.0 PRO — Más realista y profesional (2026-12-29)
+Orden de Héctor: todo más realista (gráficos y audio), imágenes públicas que se puedan usar, más completo y profesional. 57 fotos reales con licencia y crédito (17 nuevas Pexels: Uxmal, Monte Albán, Taxco, Pátzcuaro, Piedra del Sol, Cañón del Sumidero, Los Cabos, Bacalar, Campeche, Acapulco, Mazatlán, Calakmul, Cholula, San Cristóbal, Pachuca, La Paz e Isla Mujeres), galería en grande con visor a pantalla completa, portada cinematográfica, banners con título, audio suave sin tronidos (clicks, aciertos de quiz/juego, ambiente de viento/mar opcional), voz en español ajustable (velocidad/tono guardados), botón probar sonido, modo abuelos ampliado. Mismo enlace, mismo paquete/llave (versionCode 9), servidor expediente_* y panel 👑 intactos. Gratis en prueba. © 2026 Héctor Valencia.
